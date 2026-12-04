@@ -46,5 +46,5 @@ export const aboutHtml = `<!doctype html><html lang="en"><head><meta charset="ut
 ${faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('')}
 <h2>Contact</h2>
 <p>${esc(B.legal)} (Gulit Online), Bole, Woreda 13/14, Addis Ababa, Ethiopia<br>Phone: <a href="tel:${B.phone}">${B.phone}</a> · <a href="tel:${B.phone2}">${B.phone2}</a><br>Telegram: <a href="https://t.me/gulitonline1">t.me/gulitonline1</a> · TikTok: <a href="https://www.tiktok.com/@gulitonline">@gulitonline</a> · YouTube: <a href="https://www.youtube.com/@GulitOnlineMarket">@GulitOnlineMarket</a></p>
-<nav><a href="/">Shop</a><a href="/partners">Sell on Gulit</a><a href="/support">Help &amp; support</a><a href="/privacy">Privacy policy</a><a href="/terms">Terms</a></nav>
+<nav><a href="/">Shop</a><a href="/company">M O M Manufacturing PLC</a><a href="/partners">Sell on Gulit</a><a href="/support">Help &amp; support</a><a href="/privacy">Privacy policy</a><a href="/terms">Terms</a></nav>
 </main></body></html>`;
